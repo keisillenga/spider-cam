@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: #101014;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+header {
+  padding: 30px;
+  background: #1b1b24;
+}
+header h1 {
+  color: #e63946;
+  margin-bottom: 10px;
+  letter-spacing: 3px;
+}
+.camera-container {
+  margin: 40px auto;
+  padding: 25px;
+  max-width: 750px;
+  background: #20202b;
+  border-radius: 15px;
+}
+.camera-container h2 {
+  margin-bottom: 20px;
+}
+video {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 12px;
+  background: black;
+  transform: scaleX(-1);
+}
+.controls {
+  margin-top: 20px;
+}
+button {
+  padding: 12px 25px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  background: #e63946;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+button:hover {
+  background: #a41625;
+}
+#status {
+  margin-top: 20px;
+  color: #aaa;
+}
