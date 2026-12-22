@@ -3,19 +3,16 @@
   padding: 0;
   box-sizing: border-box;
 }
-
 body {
   background: #101014;
   color: white;
   font-family: Arial, sans-serif;
   text-align: center;
 }
-
 header {
   padding: 30px;
   background: #1b1b24;
 }
-
 header h1 {
   color: #e63946;
   margin-bottom: 10px;
