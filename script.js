@@ -1,2 +1,5 @@
 const video = document.getElementById("camera");
 const startBtn = document.getElementById("startBtn");
+const stopBtn = document.getElementById("stopBtn");
+const status = document.getElementById("status");
+let stream = null;
