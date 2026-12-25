@@ -3,3 +3,9 @@ const startBtn = document.getElementById("startBtn");
 const stopBtn = document.getElementById("stopBtn");
 const status = document.getElementById("status");
 let stream = null;
+
+staetBtn.addEventListener("click", async function () {
+  try {
+    stream = await navigator.mediaDevices.getUserMedia ({
+      video: true
+    });
