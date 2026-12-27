@@ -9,3 +9,6 @@ staetBtn.addEventListener("click", async function () {
     stream = await navigator.mediaDevices.getUserMedia ({
       video: true
     });
+    video.srcObject = stream;
+    status.textContent = "Camera is running!";
+  } catch (error) {
