@@ -16,3 +16,5 @@ staetBtn.addEventListener("click", async function () {
     status.textContent = "Unable to access camera.";
   }
 });
+stopBtn.addEventListener("click", function () {
+  if (stream) {
