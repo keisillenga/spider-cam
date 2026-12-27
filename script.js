@@ -12,3 +12,7 @@ staetBtn.addEventListener("click", async function () {
     video.srcObject = stream;
     status.textContent = "Camera is running!";
   } catch (error) {
+    console.error(error);
+    status.textContent = "Unable to access camera.";
+  }
+});
