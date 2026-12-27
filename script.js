@@ -19,4 +19,10 @@ staetBtn.addEventListener("click", async function () {
 stopBtn.addEventListener("click", function () {
   if (stream) {
     stream.getTracks().forEach(track => track.stop());
+    video.srcObject = null;
+    stream = null;
+    status.textContent = "Camera is currently off.";
+  }
+});
+    
     
